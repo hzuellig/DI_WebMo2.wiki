@@ -25,5 +25,4 @@ Die Animation selber ist in CSS definiert:<br/>
 			`animation-duration:10s;`<br/>
 			`animation-iteration-count:1;`<br/>
 			`animation-timing-function:cubic-bezier(0.02, 0.01, 0.21, 1);`<br/>
-			
-		`}`<br/>
+	`}`<br/>
