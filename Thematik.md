@@ -4,11 +4,13 @@
 * [Chain Reaction](http://onemorestud.io/11/chain-reaction.html)
 
 # Op-Artists
+* https://de.wikipedia.org/wiki/Op-Art
 * Bridget Riley: http://www.artnet.de/k%C3%BCnstler/bridget-riley/
 * Victor Vaserely: http://www.artnet.de/k%C3%BCnstler/victor-vasarely/
 * Yaacov Agam: http://www.artnet.de/k%C3%BCnstler/yaacov-agam/
 
 ## Bridget Riley
+[[images/BridgetRiley/1.jpg]]<br/>
 [[images/BridgetRiley/Bridget_Riley.png]]<br/>
 
 [[images/BridgetRiley/Download.jpeg]]<br/>
