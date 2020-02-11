@@ -4,7 +4,7 @@
 * Tutorial Transition: https://www.youtube.com/watch?v=oYlJR4Le228
 * Tutorial Keyframes: https://www.youtube.com/watch?v=PjR97QzOrJM
 * Tutorial Animation Fill Mode: https://www.youtube.com/watch?v=irJXZnA3g5U
-* Github Repo zu den Tutorials: https://github.com/iamshaunjp/css-animations-playlist
+
 
 ## CSS Layered Animations
 * https://tobiasahlin.com/blog/curved-path-animations-in-css/
