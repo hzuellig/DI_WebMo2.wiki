@@ -13,7 +13,7 @@
 * https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
 
 ## Trigger CSS Animation mit JQuery
-* https://codepen.io/Orb89/pen/zvOEWM
+* https://codepen.io/Orb89/pen/zvOEWM <br/> <br/>
 Zuweisung der Animation über JQuery: <br/>
 `$('.dotcontainer').css({`<br/>
           ` 'animation-name':'xAxis'`<br/>
