@@ -11,3 +11,19 @@
 
 ## Mix blend mode
 * https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
+
+## Trigger CSS Animation mit JQuery
+* https://codepen.io/Orb89/pen/zvOEWM
+Zuweisung der Animation über JQuery: <br/>
+`$('.dotcontainer').css({`<br/>
+          ` 'animation-name':'xAxis'`<br/>
+       ` });`<br/>
+Die Animation selber ist in CSS definiert:<br/>
+
+`.dotcontainer {`<br/>
+			`animation-fill-mode: forwards;`<br/>
+			`animation-duration:10s;`<br/>
+			`animation-iteration-count:1;`<br/>
+			`animation-timing-function:cubic-bezier(0.02, 0.01, 0.21, 1);`<br/>
+			
+		`}`<br/>
