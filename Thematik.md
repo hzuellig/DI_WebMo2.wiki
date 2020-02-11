@@ -9,9 +9,8 @@
 * Yaacov Agam: http://www.artnet.de/k%C3%BCnstler/yaacov-agam/
 
 ## Bridget Riley
-[[images/BridgetRiley/Bridet_Riley.png]]<br/>
-[[images/BridgetRiley/2.jpg]]<br/>
-[[images/BridgetRiley/3.jpg]]<br/>
+[[images/BridgetRiley/Bridget_Riley.png]]<br/>
+
 [[images/BridgetRiley/Download.jpeg]]<br/>
 
 
