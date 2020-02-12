@@ -9,6 +9,9 @@
 ## CSS Layered Animations
 * https://tobiasahlin.com/blog/curved-path-animations-in-css/
 
+## CSS Custom Bezier Curves
+* https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function#Timing_functions
+
 ## Mix blend mode
 * https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
 
