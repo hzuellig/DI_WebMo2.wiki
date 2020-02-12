@@ -1,3 +1,4 @@
+[[images/Screenshot.jpg]]<br/>
 
 # Ausgang -- Projekte
 * [Digital Ballet](https://www.maind.supsi.ch/portfolio/2015-16/cas1/piano-synth)
