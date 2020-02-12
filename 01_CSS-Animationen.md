@@ -29,3 +29,4 @@ Die Animation selber ist in CSS definiert:<br/>
 
 ## Sass, Access to each child
 * https://glennmccomb.com/articles/creating-smooth-sequential-animations-with-sass/
+* https://webdesign.tutsplus.com/tutorials/watch-and-compile-sass-in-five-quick-steps--cms-28275
