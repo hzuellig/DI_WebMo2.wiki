@@ -26,3 +26,6 @@ Die Animation selber ist in CSS definiert:<br/>
 			`animation-iteration-count:1;`<br/>
 			`animation-timing-function:cubic-bezier(0.02, 0.01, 0.21, 1);`<br/>
 	`}`<br/>
+
+## Sass, Access to each child
+* https://glennmccomb.com/articles/creating-smooth-sequential-animations-with-sass/
