@@ -17,9 +17,11 @@ Lasse sie zum Beispiel eine Bewegung machen, indem du sie in der x und y Richtun
 Beispiel:<br/>
 `transform: translateY(-100px);`
 ## Übung3
-Mache eine komplexere Animation über verschiedene Layers. Lies dazu den Beitrag unten. 
+Mache eine komplexere Animation über verschiedene Layers. Lies dazu den Beitrag unten von Tobias Ahlin. 
 ## Übung4
 Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu.
+## Übung5
+Probiere eine eigene Timing Function zu erstellen.
 
 ## CSS Layered Animations
 * https://tobiasahlin.com/blog/curved-path-animations-in-css/
@@ -29,6 +31,25 @@ Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu.
 
 ## Mix blend mode
 * https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
+
+## SVG
+Illustratorzeichnungen können als SVG gespeichert werden. SVG kann in html integriert und über CSS animiert werden.
+
+## SVG Clipping Path
+https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Clipping_and_masking
+
+## Übung6
+Erstelle im Illustrator eine Form. Wiederhole die Form über Effekt->Verzerrungs- und Transformationsfilter -> Transformieren. <br/>
+Speichere die Zeichnung als SVG und integriere sie in ein html Dokument.<br/>
+Animiere die Form über CSS.
+
+## Sass, Access to each child (Animation Delay)
+* https://glennmccomb.com/articles/creating-smooth-sequential-animations-with-sass/
+* https://webdesign.tutsplus.com/tutorials/watch-and-compile-sass-in-five-quick-steps--cms-28275
+
+## Übung7
+Lies das Tutorial über SASS oben. <br/>
+Versuche, die Sequenzen deiner Form über einen Animation Delay einzeln zu animieren.
 
 ## Trigger CSS Animation mit JQuery
 * https://codepen.io/Orb89/pen/zvOEWM <br/> <br/>
@@ -45,9 +66,7 @@ Die Animation selber ist in CSS definiert:<br/>
 			`animation-timing-function:cubic-bezier(0.02, 0.01, 0.21, 1);`<br/>
 	`}`<br/>
 
-## Sass, Access to each child (Animation Delay)
-* https://glennmccomb.com/articles/creating-smooth-sequential-animations-with-sass/
-* https://webdesign.tutsplus.com/tutorials/watch-and-compile-sass-in-five-quick-steps--cms-28275
+
 
 # Aufgabe
 3 schwarz/weiss Animationen (können auch Varianten derselben Idee sein).<br/>
