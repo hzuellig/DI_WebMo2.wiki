@@ -71,5 +71,7 @@ Die Animation selber ist in CSS definiert:<br/>
 # Aufgabe
 3 schwarz/weiss Animationen (können auch Varianten derselben Idee sein).<br/>
 Ausgehend von einem Werk aus der Op-Art (z.Bsp.) Bridget Riley<br/>
+[[images/BridgetRiley/99_greys.jpg]]<br/>
+[[images/BridgetRiley/SozG.gif]]<br/>
 Thema optische Täuschung, Vordergrund, Hintergrund<br/>
 **Abgabe 3.3.**
