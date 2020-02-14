@@ -1,10 +1,25 @@
 # CSS Animations
-* Übersicht: https://www.w3schools.com/css/css3_animations.asp
+* Übersicht: https://www.w3schools.com/css/css3_2dtransforms.asp
+* Übersicht Keyframe Animationen: https://www.w3schools.com/css/css3_animations.asp
 * Tutorial Transform: https://www.youtube.com/watch?v=PH35-BDak0M
 * Tutorial Transition: https://www.youtube.com/watch?v=oYlJR4Le228
 * Tutorial Keyframes: https://www.youtube.com/watch?v=PjR97QzOrJM
 * Tutorial Animation Fill Mode: https://www.youtube.com/watch?v=irJXZnA3g5U
 
+# Übungen
+## Übung1
+Platziere eine Form in der Mitte des Screens und animiere über transform einzelne Eigenschaften der Form. <br/>
+Beispiel:<br/>
+`transform: rotate(20deg);`
+## Übung2
+Erstelle eine Animation mit Keyframes und weise die Animation deiner Form zu. <br/>
+Lasse sie zum Beispiel eine Bewegung machen, indem du sie in der x und y Richtung verschiebst. <br/>
+Beispiel:<br/>
+`transform: translateY(-100px);`
+## Übung3
+Mache eine komplexere Animation über verschiedene Layers. Lies dazu den Beitrag unten. 
+## Übung4
+Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu.
 
 ## CSS Layered Animations
 * https://tobiasahlin.com/blog/curved-path-animations-in-css/
