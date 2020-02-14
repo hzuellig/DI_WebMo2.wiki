@@ -48,3 +48,9 @@ Die Animation selber ist in CSS definiert:<br/>
 ## Sass, Access to each child (Animation Delay)
 * https://glennmccomb.com/articles/creating-smooth-sequential-animations-with-sass/
 * https://webdesign.tutsplus.com/tutorials/watch-and-compile-sass-in-five-quick-steps--cms-28275
+
+# Aufgabe
+3 schwarz/weiss Animationen (können auch Varianten derselben Idee sein).<br/>
+Ausgehend von einem Werk aus der Op-Art (z.Bsp.) Bridget Riley<br/>
+Thema optische Täuschung, Vordergrund, Hintergrund<br/>
+**Abgabe 3.3.**
