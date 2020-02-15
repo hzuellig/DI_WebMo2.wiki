@@ -1,6 +1,7 @@
 
 [[images/Screenshot.jpg]]<br/>
-[[images/IMG_5871.jpg]]<br/>
+[[images/Bild1.jpg]]<br/>
+[[images/Bild2.jpg]]<br/>
 
 # Ausgang -- Projekte
 * [Digital Ballet](https://www.maind.supsi.ch/portfolio/2015-16/cas1/piano-synth)
