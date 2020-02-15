@@ -1,1 +1,0 @@
-## Illustrator Transformationen und Effekte

@@ -1,12 +1,4 @@
 
-[[images/Screenshot.jpg]]<br/>
-[[images/IMG_5871.jpg]]<br/>
-
-# Ausgang -- Projekte
-* [Digital Ballet](https://www.maind.supsi.ch/portfolio/2015-16/cas1/piano-synth)
-* [Maestro](https://www.maind.supsi.ch/portfolio/2015-16/cas1/server-maestro)
-* [Chain Reaction](http://onemorestud.io/11/chain-reaction.html)
-
 # Op-Artists
 * https://de.wikipedia.org/wiki/Op-Art
 * Bridget Riley: http://www.artnet.de/k%C3%BCnstler/bridget-riley/
