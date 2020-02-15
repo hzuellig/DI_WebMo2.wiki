@@ -1,4 +1,7 @@
 # Parametrisierung und Transformation 
+## Eadweard Muybridge
+Frühe Bewegungsstudien: https://de.wikipedia.org/wiki/Eadweard_Muybridge
+[[images/Transformation/Dancing.jpg]]<br/>
 ## Carsten Nicolai
 [[images/Transformation/CarstenNicolai.png]]<br/>
 ## Vera Molnar
