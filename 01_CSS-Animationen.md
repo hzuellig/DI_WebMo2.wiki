@@ -18,13 +18,12 @@ Beispiel auf Codepen: https://codepen.io/braican/pen/kyHFc <br/>
 Übersicht aller Eigenschaften, die animiert werden können: <br/>
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties
 ## Übung2
+Lies nochmals die Animation Properties: https://www.w3schools.com/css/css3_animations.asp <br/>
 Erstelle eine Animation mit Keyframes und weise die Animation deiner Form zu. <br/>
-Lasse sie zum Beispiel eine Bewegung machen, indem du sie in der x und y Richtung verschiebst. <br/>
-Beispiel:<br/>
-`transform: translateY(-100px);`
+Beispiel auf Codepen: https://codepen.io/tutsplus/pen/dXkppB
 
 ## Übung3
-Mache eine komplexere Animation über verschiedene Layers. Lies dazu den Beitrag unten von Tobias Ahlin. 
+Lies den Beitrag unten von Tobias Ahlin. Mache eine komplexere Animation über verschiedene Layers. 
 ## Übung4
 Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu.
 ## Übung5
