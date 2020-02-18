@@ -54,7 +54,8 @@ Die Animation selber ist in CSS definiert:<br/>
 # Aufgabe
 3 schwarz/weiss Animationen (Varianten derselben Idee).<br/>
 Ausgehend von einem Werk aus der Op-Art (z.Bsp.) Bridget Riley<br/>
-Thema optische Täuschung, Vordergrund, Hintergrund<br/>
+https://github.com/hzuellig/DI_WebMo2/wiki/00_Visuelle-Referenzen<br/>
+Thema optische Täuschung, Vordergrund, Hintergrund<br/><br/>
 Überlege dir, welche Bewegung im gewählten Bild optisch bereits angelegt ist.<br/>
 Versuche, diese Bewegung umzusetzen.<br/>
 **Abgabe 3.3.**<br/><br/>
