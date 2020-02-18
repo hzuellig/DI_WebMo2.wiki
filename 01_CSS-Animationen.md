@@ -12,12 +12,14 @@
 Platziere eine Form in der Mitte des Screens und animiere über transform einzelne Eigenschaften der Form. <br/>
 Beispiel:<br/>
 `transform: rotate(20deg);`
-Weise die Transformation über einen Hover zu und benutze Transition, um die Länge der Animation zu steuern.
+Weise die Transformation über einen Hover zu und benutze Transition, um die Länge der Animation zu steuern.<br/>
+`transition: all 2s;`
 ## Übung2
 Erstelle eine Animation mit Keyframes und weise die Animation deiner Form zu. <br/>
 Lasse sie zum Beispiel eine Bewegung machen, indem du sie in der x und y Richtung verschiebst. <br/>
 Beispiel:<br/>
 `transform: translateY(-100px);`
+Beispiel auf Codepen: https://codepen.io/braican/pen/kyHFc <br/>
 ## Übung3
 Mache eine komplexere Animation über verschiedene Layers. Lies dazu den Beitrag unten von Tobias Ahlin. 
 ## Übung4
