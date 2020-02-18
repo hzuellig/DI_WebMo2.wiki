@@ -23,11 +23,19 @@ Erstelle eine Animation mit Keyframes und weise die Animation deiner Form zu. <b
 Beispiel auf Codepen: https://codepen.io/tutsplus/pen/dXkppB
 
 ## Übung3
-Lies den Beitrag unten von Tobias Ahlin. Mache eine komplexere Animation über verschiedene Layers. 
+Lies den Artikel über Timing Functions: https://tympanus.net/codrops/css_reference/timing-function_value/<br/>
+Probiere verschiedene `transition-timing-function` aus. <br/>
+Generier eine eigene Cubic-Bezier Kurve mit diesem Tool: https://cubic-bezier.com/
+
 ## Übung4
-Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu.
+
+Lies den Beitrag von Tobias Ahlin: https://tobiasahlin.com/blog/curved-path-animations-in-css/<br/>
+Mache eine komplexere Animation über verschiedene Layers. 
+
 ## Übung5
-Probiere eine eigene Timing Function zu erstellen.
+Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu. <br/>
+https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
+
 
 ## CSS Layered Animations
 * https://tobiasahlin.com/blog/curved-path-animations-in-css/
