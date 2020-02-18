@@ -1,6 +1,7 @@
 # CSS Animations
-* Übersicht: https://www.w3schools.com/css/css3_2dtransforms.asp
+* Übersicht Transform: https://www.w3schools.com/css/css3_2dtransforms.asp
 * Übersicht Keyframe Animationen: https://www.w3schools.com/css/css3_animations.asp
+* Übersicht Transition: https://www.w3schools.com/css/css3_transitions.asp
 * Tutorial Transform: https://www.youtube.com/watch?v=PH35-BDak0M
 * Tutorial Transition: https://www.youtube.com/watch?v=oYlJR4Le228
 * Tutorial Keyframes: https://www.youtube.com/watch?v=PjR97QzOrJM
@@ -11,6 +12,7 @@
 Platziere eine Form in der Mitte des Screens und animiere über transform einzelne Eigenschaften der Form. <br/>
 Beispiel:<br/>
 `transform: rotate(20deg);`
+Weise die Transformation über einen Hover zu und benutze Transition, um die Länge der Animation zu steuern.
 ## Übung2
 Erstelle eine Animation mit Keyframes und weise die Animation deiner Form zu. <br/>
 Lasse sie zum Beispiel eine Bewegung machen, indem du sie in der x und y Richtung verschiebst. <br/>
