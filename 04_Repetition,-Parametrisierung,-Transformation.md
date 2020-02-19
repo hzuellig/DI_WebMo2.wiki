@@ -4,7 +4,7 @@ Casey Reas (einer der 'Väter' von processing, Vorgänger von p5.js) und Chandle
 Die Computerkünstlerin Vera Molnar untersucht in einer Reihe ihrer Arbeiten, wie sich eine Form über Regeln und Zufall verändert. <br/>
 Der Musiker und Computerkünstler Carsten Nicolai bespielt einen ganzen Raum mit Bewegungsabläufen, die unterschiedliche Darstellung von Zeit zeigen: https://vimeo.com/104911183 <br/>
 «The basic visual – made up of graphic translations of various units of time measurement – acts as a world clock and evokes the notion of inter- twining time, between past, present, and future. »<br/>
-Die Kinematische Typographie – zur Zeit sehr oft gesehen – arbeitet ebenfalls mit Repetition, Parametrisierung und Transformation.
+Die Kinetische Typographie – zur Zeit sehr oft gesehen – arbeitet ebenfalls mit Repetition, Parametrisierung und Transformation.
 
 ## Eadweard Muybridge
 Frühe Bewegungsstudien: https://de.wikipedia.org/wiki/Eadweard_Muybridge
