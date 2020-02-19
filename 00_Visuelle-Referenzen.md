@@ -23,3 +23,7 @@
 <!-- # Interaktion
 [[images/interaktion1.png]]<br/>
 [[images/interaktion2.png]]<br/>-->
+
+# Installative Arbeiten
+* https://onformative.com/work/true-false
+* https://onformative.com/work/meandering-river
