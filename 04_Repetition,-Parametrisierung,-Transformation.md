@@ -21,3 +21,6 @@ http://www.veramolnar.com/<br/>
 ## 
 [[images/Transformation/01.jpg]]<br/>
 
+## Kinetische Typographie
+* https://twitter.com/DIA_Mitch
+* https://www.commarts.com/project/28309/amsterdam-sinfonietta
