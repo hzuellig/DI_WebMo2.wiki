@@ -21,5 +21,3 @@ http://www.veramolnar.com/<br/>
 ## 
 [[images/Transformation/01.jpg]]<br/>
 
-# Recode
-https://itsthisnow.com/blog/2018/3/6
