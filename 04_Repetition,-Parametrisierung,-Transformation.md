@@ -24,3 +24,6 @@ http://www.veramolnar.com/<br/>
 ## Kinetische Typographie
 * https://twitter.com/DIA_Mitch
 * https://www.commarts.com/project/28309/amsterdam-sinfonietta
+
+## Casey Reas
+http://reas.com/century/
