@@ -81,7 +81,7 @@ Beziehe dich auf die Vordergrund/Hintergrund Themen der Op-Art.<br/>
 # Aufgabe Sprint 1
 1 schwarz/weiss Animation<br/>
 Ausgehend von einem Werk aus der Op-Art (z.Bsp.) Bridget Riley<br/>
-https://github.com/hzuellig/DI_WebMo2/wiki/00_Visuelle-Referenzen<br/>
+https://github.com/hzuellig/DI_WebMo2/wiki/07_Weitere-visuelle-Referenzen<br/>
 Thema optische Täuschung, Vordergrund, Hintergrund<br/><br/>
 Überlege dir, welche Bewegung im gewählten Bild optisch bereits angelegt ist.<br/>
 Versuche, diese Bewegung umzusetzen. Du hast pro Client 10 sec Zeit für deine Animation. <br/><br/>
