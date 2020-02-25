@@ -36,6 +36,9 @@ Mache eine komplexere Animation über verschiedene Layers.
 Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu. <br/>
 https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
 
+## Übung6
+Triggere die Animation über ein Event. (Javascript, JQuery). <br/>
+Beispiel unten.<br/>
 
 ## CSS Layered Animations
 * https://tobiasahlin.com/blog/curved-path-animations-in-css/
@@ -56,22 +59,19 @@ Zuweisung der Animation über JQuery: <br/>
        ` });`<br/>
 Die Animation selber ist in CSS definiert:<br/>
 
-`.dotcontainer {`<br/>
-			`animation-fill-mode: forwards;`<br/>
-			`animation-duration:10s;`<br/>
-			`animation-iteration-count:1;`<br/>
-			`animation-timing-function:cubic-bezier(0.02, 0.01, 0.21, 1);`<br/>
-	`}`<br/>
 
 
 
-# Aufgabe
-3 schwarz/weiss Animationen (Varianten derselben Idee).<br/>
+# Aufgabe Sprint 1
+1 schwarz/weiss Animation<br/>
 Ausgehend von einem Werk aus der Op-Art (z.Bsp.) Bridget Riley<br/>
 https://github.com/hzuellig/DI_WebMo2/wiki/00_Visuelle-Referenzen<br/>
 Thema optische Täuschung, Vordergrund, Hintergrund<br/><br/>
 Überlege dir, welche Bewegung im gewählten Bild optisch bereits angelegt ist.<br/>
-Versuche, diese Bewegung umzusetzen.<br/>
+Versuche, diese Bewegung umzusetzen. Du hast 10 sec Zeit für deine Animation. <br/><br/>
+Lass die Bewegung sequentiell über verschiedene Screens laufen. <br/>
+Unterstütze sie allenfalls mit einer zweiten Bewegung, wie einer roten Linie, die von links nach rechts läuft.<br/>
+
 **Abgabe 3.3.**<br/><br/>
 
 [[images/BridgetRiley/99_greys.jpg]]<br/>
