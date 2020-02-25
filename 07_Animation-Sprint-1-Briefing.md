@@ -5,7 +5,7 @@ Interaction of Color: https://www.youtube.com/watch?v=hYn3Ou8L3o0 <br/>
 Beispiel p5: https://editor.p5js.org/hzuellig/sketches/h8XK0PjsQ <br/>
 Op-Art: https://github.com/hzuellig/DI_WebMo2/wiki/07_Visuelle-Referenzen <br/><br/>
 Die flimmernden Effekte, die viele Op-Art Werke haben, sind auf solche Interaktionen zurückzuführen. Widersprüchliche Informationen lösen das Flimmern aus. Das Hirn denkt, das ist dieselbe Farbe, dasselbe Element – es wiederholt sich ja. 
-Aber es ist auch ein unterschiedliches Element, denn es wirkt anders – der Hintergrund ändert sich. <br/>
+Aber es ist auch ein unterschiedliches Element, denn es wirkt anders – der Hintergrund ändert sich. <br/><br/>
 Ein anderer Aspekt ist das Zusammenspiel von Grund und Form. In der Gestalttheorie gibt es das _Gesetz der Prägnanz_ das besagt, dass wir grafische Objekte entweder als Vorder- oder Hintergrund wahrnehmen. Die Uneindeutigkeit von Vorder- und Hintergrund findet sich oft in den Werken von Bridget Riley.<br/>
 <br/>
 In unserem Zusammenhang ist Op-Art interessant. Zum einen, weil die Werke oft sehr parametrisch aufgebaut sind. <br/>
