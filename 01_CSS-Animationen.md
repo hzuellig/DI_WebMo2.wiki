@@ -36,6 +36,9 @@ Mache eine komplexere Animation über verschiedene Layers.
 Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu. <br/>
 https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
 
+## Übung6
+Triggere die Animation über ein Event. (Javascript, JQuery). <br/>
+Beispiel unten.<br/>
 
 ## CSS Layered Animations
 * https://tobiasahlin.com/blog/curved-path-animations-in-css/
@@ -56,12 +59,6 @@ Zuweisung der Animation über JQuery: <br/>
        ` });`<br/>
 Die Animation selber ist in CSS definiert:<br/>
 
-`.dotcontainer {`<br/>
-			`animation-fill-mode: forwards;`<br/>
-			`animation-duration:10s;`<br/>
-			`animation-iteration-count:1;`<br/>
-			`animation-timing-function:cubic-bezier(0.02, 0.01, 0.21, 1);`<br/>
-	`}`<br/>
 
 
 
