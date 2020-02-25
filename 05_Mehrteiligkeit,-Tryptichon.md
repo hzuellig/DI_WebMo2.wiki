@@ -1,2 +1,0 @@
-# Mehrteiligkeit, Tryptichon
-Das Thema Mehrteiligkeit wurde in der Kunstgeschichte immer wieder aufgenommen und bearbeitet. Wir kennen dreiteilige Arbeiten unter dem Namen Triptychon https://de.wikipedia.org/wiki/Triptychon.
