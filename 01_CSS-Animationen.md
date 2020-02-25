@@ -71,6 +71,8 @@ Triggere den Event über den Socketserver. Regel: nur ein Client darf aufs Mal a
 ## Übung7
 Beispiel: [SVG Clipping](files/mask1.zip) <br/>
 Studiere das Beispiel -- ein SVG Pfad wird hier als Maskierung benutzt. Zusätzlich wird er animiert. <br/>
+Mehr Info zu SVG Clipping Path<br/>
+https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Clipping_and_masking<br/>
 Baue ein eigenes Beispiel, in dem eine Form als Maskierung benutzt wird. <br/> 
 Beziehe dich auf die Vordergrund/Hintergrund Themen der Op-Art.<br/>
 
