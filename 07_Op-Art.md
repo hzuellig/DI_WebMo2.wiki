@@ -15,3 +15,4 @@ Zum anderen, weil sie eine Bewegung implizieren – man hat das Gefühl, etwas b
 Sich dieser gemeinten Bewegung bewusst zu werden und sie umzusetzen, ist eure Aufgabe. <br/>
 Dabei geht es um eine **Interpretation**, nicht um eine **Ausführung**. Interpretation meint, ihr könnt von einem charakteristischen Element – wie zum Beispiel dem Kipp Effekt von Vordergrund-Hintergrund in Bridget Rileys Arbeit ausgehen und diesen umsetzten. Ihr müsst aber nicht zwingend auch die Streifen und die Form der Raute übernehmen.<br/><br/>
 [[images/BridgetRiley/1.jpg]]<br/>
+[[images/BridgetRiley/99_greys.jpg]]<br/>
