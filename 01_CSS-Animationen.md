@@ -60,7 +60,9 @@ Mache eine komplexere Animation über verschiedene Layers.
 
 ## Übung5
 Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu. <br/>
-https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
+https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode <br/>
+Beispiel: https://codepen.io/hzuellig/pen/gOpmpwZ <br/>
+Beziehe dich auf die Vordergrund/Hintergrund Themen der Op-Art.<br/>
 
 ## Übung6
 Triggere die Animation über ein Event. (Javascript, JQuery). <br/>
