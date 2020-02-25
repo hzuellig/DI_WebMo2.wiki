@@ -1,6 +1,7 @@
 # CSS Animations
-* Übersicht: https://www.w3schools.com/css/css3_2dtransforms.asp
+* Übersicht Transform: https://www.w3schools.com/css/css3_2dtransforms.asp
 * Übersicht Keyframe Animationen: https://www.w3schools.com/css/css3_animations.asp
+* Übersicht Transition: https://www.w3schools.com/css/css3_transitions.asp
 * Tutorial Transform: https://www.youtube.com/watch?v=PH35-BDak0M
 * Tutorial Transition: https://www.youtube.com/watch?v=oYlJR4Le228
 * Tutorial Keyframes: https://www.youtube.com/watch?v=PjR97QzOrJM
@@ -10,18 +11,31 @@
 ## Übung1
 Platziere eine Form in der Mitte des Screens und animiere über transform einzelne Eigenschaften der Form. <br/>
 Beispiel:<br/>
-`transform: rotate(20deg);`
+`transform: rotate(20deg);`<br/>
+Weise die Transformation über einen Hover zu und benutze Transition, um die Länge der Animation zu steuern.<br/>
+`transition: all 2s;`<br/>
+Beispiel auf Codepen: https://codepen.io/braican/pen/kyHFc <br/>
+Übersicht aller Eigenschaften, die animiert werden können: <br/>
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties
 ## Übung2
+Lies nochmals die Animation Properties: https://www.w3schools.com/css/css3_animations.asp <br/>
 Erstelle eine Animation mit Keyframes und weise die Animation deiner Form zu. <br/>
-Lasse sie zum Beispiel eine Bewegung machen, indem du sie in der x und y Richtung verschiebst. <br/>
-Beispiel:<br/>
-`transform: translateY(-100px);`
+Beispiel auf Codepen: https://codepen.io/tutsplus/pen/dXkppB
+
 ## Übung3
-Mache eine komplexere Animation über verschiedene Layers. Lies dazu den Beitrag unten von Tobias Ahlin. 
+Lies den Artikel über Timing Functions: https://tympanus.net/codrops/css_reference/timing-function_value/<br/>
+Probiere verschiedene `transition-timing-function` aus. <br/>
+Generier eine eigene Cubic-Bezier Kurve mit diesem Tool: https://cubic-bezier.com/
+
 ## Übung4
-Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu.
+
+Lies den Beitrag von Tobias Ahlin: https://tobiasahlin.com/blog/curved-path-animations-in-css/<br/>
+Mache eine komplexere Animation über verschiedene Layers. 
+
 ## Übung5
-Probiere eine eigene Timing Function zu erstellen.
+Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu. <br/>
+https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
+
 
 ## CSS Layered Animations
 * https://tobiasahlin.com/blog/curved-path-animations-in-css/
@@ -52,10 +66,13 @@ Die Animation selber ist in CSS definiert:<br/>
 
 
 # Aufgabe
-3 schwarz/weiss Animationen (können auch Varianten derselben Idee sein).<br/>
+3 schwarz/weiss Animationen (Varianten derselben Idee).<br/>
 Ausgehend von einem Werk aus der Op-Art (z.Bsp.) Bridget Riley<br/>
-Thema optische Täuschung, Vordergrund, Hintergrund<br/>
+https://github.com/hzuellig/DI_WebMo2/wiki/00_Visuelle-Referenzen<br/>
+Thema optische Täuschung, Vordergrund, Hintergrund<br/><br/>
+Überlege dir, welche Bewegung im gewählten Bild optisch bereits angelegt ist.<br/>
+Versuche, diese Bewegung umzusetzen.<br/>
 **Abgabe 3.3.**<br/><br/>
 
 [[images/BridgetRiley/99_greys.jpg]]<br/>
-[[images/BridgetRiley/SozG.gif]]<br/>
+

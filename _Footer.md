@@ -1,1 +1,2 @@
-Digital Ideation HSLU Web Mobile 2, 2020 –– Dozentinnen: Maria Husmann und Hanna Züllig
+Digital Ideation HSLU Web Mobile 2, 2020 –– Dozentinnen: Maria Husmann und Hanna Züllig<br/>
+Lizenziert unter: Attribution-NonCommercial 4.0 International https://creativecommons.org/licenses/by-nc/4.0/legalcode
