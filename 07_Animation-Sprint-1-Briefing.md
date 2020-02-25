@@ -2,7 +2,7 @@
 Op-Art ist eine Kunstrichtung aus den 60-er, 70-er Jahren, deren Vertreter stark mit visuellen Effekten und Irritationen gearbeitet haben. Op-Art führt damit Themen aus der Bauhaus Zeit weiter. Joseph Albers, einer der wichtigen Vertreter vom Bauhaus hat unter «Interaction of Color» die Interaktionen untersucht, die benachbarte Farb- und Helligkeitswerte haben. 
 Ein und dieselbe Farbe kann hell oder dunkel wirken, je nach Umgebungsfarbe. <br/>
 Interaction of Color: https://www.youtube.com/watch?v=hYn3Ou8L3o0 <br/>
-Beispiel p5: https://editor.p5js.org/hzuellig/present/h8XK0PjsQ
+Beispiel p5: https://editor.p5js.org/hzuellig/present/h8XK0PjsQ <br/>
 Op-Art: https://github.com/hzuellig/DI_WebMo2/wiki/07_Visuelle-Referenzen <br/>
 Die flimmernden Effekte, die viele Op-Art Werke haben, sind auf solche Interaktionen zurückzuführen. Widersprüchliche Informationen lösen das Flimmern aus. Das Hirn denkt, das ist dieselbe Farbe, dasselbe Element – es wiederholt sich ja. 
 Aber es ist auch ein unterschiedliches Element, denn es wirkt anders – der Hintergrund ändert sich. <br/><br/>
