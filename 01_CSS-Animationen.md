@@ -25,8 +25,10 @@ Zuweisung der Animation über JQuery: <br/>
 `$('.dotcontainer').css({`<br/>
           ` 'animation-name':'xAxis'`<br/>
        ` });`<br/>
-Die Animation selber ist in CSS definiert:<br/>
+(Die Animation mit dem Namen xAxis ist in CSS definiert)<br/>
 
+**Zusatz für Fokus Informatik**<br/>
+Triggere den Event über den Socketserver. Regel: nur ein Client darf aufs Mal abspielen. <br/>
 
 
 ***
