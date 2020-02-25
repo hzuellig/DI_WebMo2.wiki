@@ -1,4 +1,4 @@
-# CSS Animations
+# CSS Animations Tutorials, Referenzen
 * Übersicht Transform: https://www.w3schools.com/css/css3_2dtransforms.asp
 * Übersicht Keyframe Animationen: https://www.w3schools.com/css/css3_animations.asp
 * Übersicht Transition: https://www.w3schools.com/css/css3_transitions.asp
@@ -6,6 +6,31 @@
 * Tutorial Transition: https://www.youtube.com/watch?v=oYlJR4Le228
 * Tutorial Keyframes: https://www.youtube.com/watch?v=PjR97QzOrJM
 * Tutorial Animation Fill Mode: https://www.youtube.com/watch?v=irJXZnA3g5U
+
+# Beispiele
+## CSS Layered Animations
+* https://tobiasahlin.com/blog/curved-path-animations-in-css/
+
+## CSS Custom Bezier Curves
+* https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function#Timing_functions
+
+## Mix blend mode
+* https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
+
+
+
+## Trigger CSS Animation mit JQuery
+* https://codepen.io/Orb89/pen/zvOEWM <br/> <br/>
+Zuweisung der Animation über JQuery: <br/>
+`$('.dotcontainer').css({`<br/>
+          ` 'animation-name':'xAxis'`<br/>
+       ` });`<br/>
+Die Animation selber ist in CSS definiert:<br/>
+
+
+
+***
+
 
 # Übungen
 ## Übung1
@@ -40,27 +65,11 @@ https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
 Triggere die Animation über ein Event. (Javascript, JQuery). <br/>
 Beispiel unten.<br/>
 
-## CSS Layered Animations
-* https://tobiasahlin.com/blog/curved-path-animations-in-css/
-
-## CSS Custom Bezier Curves
-* https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function#Timing_functions
-
-## Mix blend mode
-* https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
-
-
-
-## Trigger CSS Animation mit JQuery
-* https://codepen.io/Orb89/pen/zvOEWM <br/> <br/>
-Zuweisung der Animation über JQuery: <br/>
-`$('.dotcontainer').css({`<br/>
-          ` 'animation-name':'xAxis'`<br/>
-       ` });`<br/>
-Die Animation selber ist in CSS definiert:<br/>
-
-
-
+## Übung7
+Beispiel: [SVG Clipping](files/mask1.zip) <br/>
+Studiere das Beispiel -- ein SVG Pfad wird hier als Maskierung benutzt. Zusätzlich wird er animiert. <br/>
+Baue ein eigenes Beispiel, in dem eine Form als Maskierung benutzt wird. <br/> 
+Beziehe dich auf die Vordergrund/Hintergrund Themen der Op-Art.<br/>
 
 # Aufgabe Sprint 1
 1 schwarz/weiss Animation<br/>
