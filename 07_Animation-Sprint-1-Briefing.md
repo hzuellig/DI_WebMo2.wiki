@@ -1,9 +1,11 @@
 # Op-Art
 Op-Art ist eine Kunstrichtung aus den 60-er, 70-er Jahren, deren Vertreter stark mit visuellen Effekten und Irritationen gearbeitet haben. Op-Art führt damit Themen aus der Bauhaus Zeit weiter. Joseph Albers, einer der wichtigen Vertreter vom Bauhaus hat unter «Interaction of Color» die Interaktionen untersucht, die benachbarte Farb- und Helligkeitswerte haben. 
 Ein und dieselbe Farbe kann hell oder dunkel wirken, je nach Umgebungsfarbe. <br/>
+Visuelle Referenzen: https://github.com/hzuellig/DI_WebMo2/wiki/07_Visuelle-Referenzen <br/>
 Die flimmernden Effekte, die viele Op-Art Werke haben, sind auf solche Interaktionen zurückzuführen. Widersprüchliche Informationen lösen das Flimmern aus. Das Hirn denkt, das ist dieselbe Farbe, dasselbe Element – es wiederholt sich ja. 
 Aber es ist auch ein unterschiedliches Element, denn es wirkt anders – der Hintergrund ändert sich. <br/><br/>
 In unserem Zusammenhang ist Op-Art interessant. Zum einen, weil die Werke oft sehr parametrisch aufgebaut sind. <br/>
 Zum anderen, weil sie eine Bewegung implizieren – man hat das Gefühl, etwas bewegt sich, könnte sich bewegen – oder 'sieht' eine Bewegung, die aber nicht da ist. <br/><br/>
 Sich dieser gemeinten Bewegung bewusst zu werden und sie umzusetzen, ist eure Aufgabe. <br/>
-Dabei geht es um eine **Interpretatio**n, nicht um eine **Ausführung **. Interpretation meint, ihr könnt von einem charakteristischen Element – wie zum Beispiel dem Kipp Effekt von Vordergrund-Hintergrund in Bridget Rileys Arbeit ausgehen und diesen umsetzten. Ihr müsst aber nicht zwingend auch die Streifen und die Form der Raute übernehmen.
+Dabei geht es um eine **Interpretatio**n, nicht um eine **Ausführung **. Interpretation meint, ihr könnt von einem charakteristischen Element – wie zum Beispiel dem Kipp Effekt von Vordergrund-Hintergrund in Bridget Rileys Arbeit ausgehen und diesen umsetzten. Ihr müsst aber nicht zwingend auch die Streifen und die Form der Raute übernehmen.<br/>
+[[images/BridgetRiley/1.jpg]]<br/>
