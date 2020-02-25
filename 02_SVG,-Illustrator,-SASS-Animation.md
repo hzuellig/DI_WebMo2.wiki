@@ -18,5 +18,4 @@ Lies das Tutorial über SASS oben. <br/>
 Versuche, die Sequenzen deiner Form über einen Animation Delay einzeln zu animieren. <br/>
 Online SASS Compiler: http://beautifytools.com/sass-compiler.php
 
-## SVG Clipping Path
-https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Clipping_and_masking
+
