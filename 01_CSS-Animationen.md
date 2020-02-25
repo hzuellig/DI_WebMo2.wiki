@@ -27,8 +27,7 @@ Zuweisung der Animation über JQuery: <br/>
        ` });`<br/>
 (Die Animation mit dem Namen xAxis ist in CSS definiert)<br/>
 
-**Zusatz für Fokus Informatik**<br/>
-Triggere den Event über den Socketserver. Regel: nur ein Client darf aufs Mal abspielen. <br/>
+
 
 
 ***
@@ -65,7 +64,9 @@ https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
 
 ## Übung6
 Triggere die Animation über ein Event. (Javascript, JQuery). <br/>
-Beispiel unten.<br/>
+Beispiel oben.<br/>
+**Zusatz für Fokus Informatik**<br/>
+Triggere den Event über den Socketserver. Regel: nur ein Client darf aufs Mal abspielen. <br/>
 
 ## Übung7
 Beispiel: [SVG Clipping](files/mask1.zip) <br/>
