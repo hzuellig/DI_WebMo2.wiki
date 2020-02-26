@@ -34,6 +34,10 @@ Zuweisung der Animation über JQuery: <br/>
 
 
 # Übungen
+
+Sammeln der Übungen in einer gemeinsamen Repository: <br/>
+https://github.com/digitalideation/studio_webmobile2_2020 <br/>
+
 ## Übung1
 Platziere eine Form in der Mitte des Screens und animiere über transform einzelne Eigenschaften der Form. <br/>
 Beispiel:<br/>
