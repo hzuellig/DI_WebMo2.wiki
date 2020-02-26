@@ -28,7 +28,8 @@ Zuweisung der Animation über JQuery: <br/>
 (Die Animation mit dem Namen xAxis ist in CSS definiert)<br/>
 
 
-
+## SVG Filter
+https://tympanus.net/codrops/2019/02/19/svg-filter-effects-creating-texture-with-feturbulence/
 
 ***
 
