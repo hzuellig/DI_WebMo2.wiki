@@ -5,7 +5,7 @@ https://www.w3schools.com/cssref/css3_pr_animation-direction.asp<br/>
 d.h. `animation-direction: normal` für vorwärts und `animation-direction: reverse` für rückwärts
 
 ## immer das das n-te Element suchen 
-Javascript Modulo <br/>
+Javascript Modulo https://www.w3schools.com/js/js_arithmetic.asp <br/>
 `if(id%2 > 0){` <br/>
   `//do something` <br/>
 `}`<br/>
