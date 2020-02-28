@@ -61,7 +61,11 @@ Generier eine eigene Cubic-Bezier Kurve mit diesem Tool: https://cubic-bezier.co
 ## Übung4
 
 Lies den Beitrag von Tobias Ahlin: https://tobiasahlin.com/blog/curved-path-animations-in-css/<br/>
-Mache eine komplexere Animation über verschiedene Layers. 
+Mache eine komplexere Animation über verschiedene Layers. <br/>
+Falls ihr svg Elemente per CSS je um ihr eigenes Zentrum drehen (oder skalieren) wollt:<br/>
+`transform-box: fill-box;`<br/>
+`transform-origin: center;`<br/>
+auf das Element setzen<br/>
 
 ## Übung5
 Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu. <br/>
