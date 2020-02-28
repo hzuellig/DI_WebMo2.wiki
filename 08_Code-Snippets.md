@@ -6,7 +6,7 @@ d.h. `animation-direction: normal` für vorwärts und `animation-direction: reve
 
 ## Immer das das n-te Element ansprechen
 Javascript Modulo https://www.w3schools.com/js/js_arithmetic.asp <br/>
-`if(id%2 > 0){` <br/>
+`if(id%2 == 0){` <br/>
   `//do something` <br/>
 `}`<br/>
 Führt eine Aktion auf jedem zweiten Element aus. <br/>
