@@ -1,3 +1,9 @@
+Zach Liebermann talks about Creative Coding:<br/>
+https://www.youtube.com/watch?v=bmztlO9_Wvo<br/><br/>
+
+Vera Molnar<br/>
+https://vimeo.com/119799974<br/><br/>
+
 # Repetition, Parametrisierung und Transformation 
 Repetition, Transformation und Parametrisierung sind elementare Entwurfstechniken – speziell im Zusammenhang mit Code und Animation. Der Fotograf Eadweard Muybridge hielt mit seinen frühen Bewegungsstudien Phasen eines Ablaufs fest und begründete damit die Chronofotografie. In diesen zeitlichen Abläufen ist der Wandel durch Bewegung deutlich nachvollziehbar. <br/>
 Casey Reas (einer der 'Väter' von processing, Vorgänger von p5.js) und Chandler McWilliams zeigen eine Reihe von Beispielen zu Repeat, Transform, Parametrize: http://formandcode.com/.<br/>
