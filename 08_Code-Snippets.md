@@ -31,3 +31,17 @@ Aber die canvas API bietet direkt Zugriff und kann in p5.js integiert werden. <b
 `this.drawingContext.beginPath();`<br/>
 `this.drawingContext.fill(g);`<br/>
 https://developer.mozilla.org/en-US/docs/Web/API/Path2D/Path2D<br/>
+
+## SVG Path Properties als cartesianische Koordinaten auslesen 
+https://github.com/rveciana/svg-path-properties <br/>
+Javascript Library, die Zugriff auf SVG Elemente bietet. Koordinaten an einem gegebenen Punkt können ausgelesen werden. 
+Beispiel: <br/>
+`let meinsvgpath="M328.7,143.8h68.1c47.4,0,65.1,30,64.2,57.6c-0.3,15.6-6.9,33-27.3,43.2c29.7,8.4,40.5,29.4,40.5,53.7c0,26.1-17.7,57.9-72.3,57.9h-73.2V143.8z";`<br/>
+`let properties = new svgPathProperties.svgPathProperties(meinsvgpath);`<br/>
+        `let sep = properties.getTotalLength()/30;`<br/>
+
+        `for (let i = 0; i <=30; i++) {`<br/>
+            `let pos = properties.getPropertiesAtLength(parseInt(i*sep));`<br/>
+            `console.log(pos); //pos enthaelt x,y,tangentX,tangentY`<br/>
+           
+        `}`<br/>
