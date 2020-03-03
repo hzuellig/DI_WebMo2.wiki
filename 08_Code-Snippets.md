@@ -28,6 +28,10 @@ Ihr seht, bei jeder dritten Iteration ist der Rest 0 --> jedes dritte Element ka
 ## Repetition Loops
 * Loops: https://exorciser.ch/di/four/kickprog/repetition <br/>
 * Daniel Shiffmann erklärt Loops
+
+## SVG Path Notation
+https://www.w3schools.com/graphics/svg_path.asp<br/>
+
 ## SVG Shapes in p5.js
 p5.js selber hat keine Schnittstelle, um SVG's als geometrische Objekte einzulesen. (Sie werden als Bitmaps eingelesen). 
 Aber die canvas API bietet direkt Zugriff und kann in p5.js integiert werden. <br/>Beispiel: <br/>
@@ -35,6 +39,7 @@ Aber die canvas API bietet direkt Zugriff und kann in p5.js integiert werden. <b
 `this.drawingContext.beginPath();`<br/>
 `this.drawingContext.fill(g);`<br/>
 https://developer.mozilla.org/en-US/docs/Web/API/Path2D/Path2D<br/>
+
 
 ## SVG Path Properties als cartesianische Koordinaten auslesen 
 https://github.com/rveciana/svg-path-properties <br/>
