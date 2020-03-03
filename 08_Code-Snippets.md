@@ -21,6 +21,10 @@ etc.<br/>
 Ihr seht, bei jeder dritten Iteration ist der Rest 0 --> jedes dritte Element kann so angesprochen werden.
 
 # p5js
+## Tutorial textToPoints in p5
+* https://www.youtube.com/watch?v=4hA7G3gup-4
+* https://p5js.org/reference/#/p5.Font/textToPoints
+
 ## Repetition Loops
 * Loops: https://exorciser.ch/di/four/kickprog/repetition <br/>
 * Daniel Shiffmann erklärt Loops
