@@ -8,8 +8,8 @@ https://p5js.org/reference/#/p5.Oscillator
 
 ## The Nature of Code (Daniel Shiffman)
 * https://github.com/nature-of-code/noc-examples-p5.js?files=1 (Code in p5.js)
-* https://www.youtube.com/watch?v=6vX8wT1G798 
-* https://natureofcode.com/
+* https://www.youtube.com/watch?v=6vX8wT1G798 (Tutorial Sessions zu Nature of Code)
+* https://natureofcode.com/ (Website)
 
 ## Tutorial zu Classes (Object-Oriented Programming) in JavaScript
 * https://www.youtube.com/watch?v=T-HGdc8L-7w
