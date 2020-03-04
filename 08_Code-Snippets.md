@@ -21,6 +21,11 @@ etc.<br/>
 Ihr seht, bei jeder dritten Iteration ist der Rest 0 --> jedes dritte Element kann so angesprochen werden.
 
 # p5js
+## The Nature of Code (Daniel Shiffman)
+* https://github.com/nature-of-code/noc-examples-p5.js?files=1 (Code in p5.js)
+* https://www.youtube.com/watch?v=6vX8wT1G798 
+* https://natureofcode.com/
+
 ## Tutorial textToPoints in p5
 * https://www.youtube.com/watch?v=4hA7G3gup-4
 * https://p5js.org/reference/#/p5.Font/textToPoints
