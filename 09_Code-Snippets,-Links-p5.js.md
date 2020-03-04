@@ -11,6 +11,9 @@ https://p5js.org/reference/#/p5.Oscillator
 * https://www.youtube.com/watch?v=6vX8wT1G798 
 * https://natureofcode.com/
 
+Tutorial Classes in JavaScript
+* https://www.youtube.com/watch?v=T-HGdc8L-7w
+
 ## Tutorial textToPoints in p5
 * https://www.youtube.com/watch?v=4hA7G3gup-4
 * https://p5js.org/reference/#/p5.Font/textToPoints
